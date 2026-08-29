@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 4fr 2fr;
+    grid-template-rows: 7fr 3fr;
+    gap: 1em;
+    padding: 1em;
+}
+
+#arena {
+    grid-column: 1 / 2; 
+    grid-row: 1 / 2;
+    border: 2px solid black;
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr;
+}
+
+.location {
+    border: 2px solid black;
+    height:90%;
+    width:80%;
+    align-self: center;
+    justify-self: center;
+}
+
+#sidebar {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    border: 2px solid black;
+}
+
+#hand {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    border: 2px solid black;
+}
