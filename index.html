@@ -8,102 +8,167 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-<div id="arena"> 
-    <div class="tile" id="t19"> </div>
-    <div class="tile" id="t29"> </div>
-    <div class="tile" id="t39"> </div>
-    <div class="tile" id="t49"> </div>
-    <div class="tile" id="t59"> </div>
-    <div class="tile" id="t69"> </div>
-    <div class="tile" id="t79"> </div>
-    <div class="tile" id="t89"> </div>
-    <div class="tile" id="t99"> </div>
-    <div class="tile" id="t18"> </div>
-    <div class="tile" id="t28"> </div>
-    <div class="tile" id="t38"> </div>
-    <div class="tile" id="t48"> </div>
-    <div class="tile" id="t58"> </div>
-    <div class="tile" id="t68"> </div>
-    <div class="tile" id="t78"> </div>
-    <div class="tile" id="t88"> </div>
-    <div class="tile" id="t98"> </div>
-    <div class="tile" id="t17"> </div>
-    <div class="tile" id="t27"> </div>
-    <div class="tile" id="t37"> </div>
-    <div class="tile" id="t47"> </div>
-    <div class="tile" id="t57"> </div>
-    <div class="tile" id="t67"> </div>
-    <div class="tile" id="t77"> </div>
-    <div class="tile" id="t87"> </div>
-    <div class="tile" id="t97"> </div>
-    <div class="tile" id="t16"> </div>
-    <div class="tile" id="t26"> </div>
-    <div class="tile" id="t36"> </div>
-    <div class="tile" id="t46"> </div>
-    <div class="tile" id="t56"> </div>
-    <div class="tile" id="t66"> </div>
-    <div class="tile" id="t76"> </div>
-    <div class="tile" id="t86"> </div>
-    <div class="tile" id="t96"> </div>
-    <div class="tile" id="t15"> </div>
-    <div class="tile" id="t25"> </div>
-    <div class="tile" id="t35"> </div>
-    <div class="tile" id="t45"> </div>
-    <div class="tile" id="t55"> </div>
-    <div class="tile" id="t65"> </div>
-    <div class="tile" id="t75"> </div>
-    <div class="tile" id="t85"> </div>
-    <div class="tile" id="t95"> </div>
-    <div class="tile" id="t14"> </div>
-    <div class="tile" id="t24"> </div>
-    <div class="tile" id="t34"> </div>
-    <div class="tile" id="t44"> </div>
-    <div class="tile" id="t54"> </div>
-    <div class="tile" id="t64"> </div>
-    <div class="tile" id="t74"> </div>
-    <div class="tile" id="t84"> </div>
-    <div class="tile" id="t94"> </div>
-    <div class="tile" id="t13"> </div>
-    <div class="tile" id="t23"> </div>
-    <div class="tile" id="t33"> </div>
-    <div class="tile" id="t43"> </div>
-    <div class="tile" id="t53"> </div>
-    <div class="tile" id="t63"> </div>
-    <div class="tile" id="t73"> </div>
-    <div class="tile" id="t83"> </div>
-    <div class="tile" id="t93"> </div>
-    <div class="tile" id="t12"> </div>
-    <div class="tile" id="t22"> </div>
-    <div class="tile" id="t32"> </div>
-    <div class="tile" id="t42"> </div>
-    <div class="tile" id="t52"> </div>
-    <div class="tile" id="t62"> </div>
-    <div class="tile" id="t72"> </div>
-    <div class="tile" id="t82"> </div>
-    <div class="tile" id="t92"> </div>
-    <div class="tile" id="t11"> </div>
-    <div class="tile" id="t21"> </div>
-    <div class="tile" id="t31"> </div>
-    <div class="tile" id="t41"> </div>
-    <div class="tile" id="t51"> </div>
-    <div class="tile" id="t61"> </div>
-    <div class="tile" id="t71"> </div>
-    <div class="tile" id="t81"> </div>
-    <div class="tile" id="t91"> </div>
-</div>
-<div id="Xsidebar">
-    <div class="Xblock" id="Xblock1"> </div>
-    <div class="Xblock" id="Xblock2"> </div>
-    <div class="Xblock" id="Xblock3"> </div>
-    <div class="Xblock" id="Xblock4"> </div>
+
+<div id="sidebars">
+    <div id="Xsidebar">
+        <div class="Xblock" id="Xblock1"> <img src="media/triangle.png" alt="Triangle"> </div>
+        <div class="Xblock" id="Xblock2"> <img src="media/triangle.png" alt="Triangle"></div>
+        <div class="Xblock" id="Xblock3"><img src="media/triangle.png" alt="Triangle"> </div>
     </div>
+    <div id="Osidebar">
+    <div class="Oblock" id="Oblock1"> <img src="media/square.png" alt="Square"></div>
+    <div class="Oblock" id="Oblock2"> <img src="media/square.png" alt="Square"></div>
+    <div class="Oblock" id="Oblock3"> <img src="media/square.png" alt="Square"></div>
+    <div class="Oblock" id="Oblock4"> <img src="media/square.png" alt="Square"></div>    
+     </div>
 </div>
 
-<div id="Osidebar">
-    <div class="Oblock" id="Oblock1"> </div>
-    <div class="Oblock" id="Oblock2"> </div>
-    <div class="Oblock" id="Oblock3"> </div>
-    <div class="Oblock" id="Oblock4"> </div>    
-     </div>
+<div id="pushButtons">
+    <div class="pushrightButtons">
+        <button class="pushright" id="push-right-9">9 </button>
+        <button class="pushright" id="push-right-8">8 </button>
+        <button class="pushright" id="push-right-7">7 </button>
+        <button class="pushright" id="push-right-6">6 </button>
+        <button class="pushright" id="push-right-5">5 </button>
+        <button class="pushright" id="push-right-4">4 </button>
+        <button class="pushright" id="push-right-3">3 </button>
+        <button class="pushright" id="push-right-2">2 </button>
+        <button class="pushright" id="push-right-1">1 </button>
+    </div>
+    <div id="pushUpDownButtons">
+        <div class="pushdownButtons">
+            <button class="pushdown" id="push-down-1">1 </button>
+            <button class="pushdown" id="push-down-2">2 </button>
+            <button class="pushdown" id="push-down-3">3 </button>
+            <button class="pushdown" id="push-down-4">4 </button>
+            <button class="pushdown" id="push-down-5">5 </button>
+            <button class="pushdown" id="push-down-6">6 </button>
+            <button class="pushdown" id="push-down-7">7 </button>
+            <button class="pushdown" id="push-down-8">8 </button>
+            <button class="pushdown" id="push-down-9">9 </button>
+        </div>
+            <div id="arena"> 
+                <div class="tile" id="t19"> </div>
+                <div class="tile" id="t29"> </div>
+                <div class="tile" id="t39"> </div>
+                <div class="tile" id="t49"> </div>
+                <div class="tile" id="t59"> </div>
+                <div class="tile" id="t69"> </div>
+                <div class="tile" id="t79"> </div>
+                <div class="tile" id="t89"> </div>
+                <div class="tile" id="t99"> </div>
+                <div class="tile" id="t18"> </div>
+                <div class="tile" id="t28"> </div>
+                <div class="tile" id="t38"> </div>
+                <div class="tile" id="t48"> </div>
+                <div class="tile" id="t58"> </div>
+                <div class="tile" id="t68"> </div>
+                <div class="tile" id="t78"> </div>
+                <div class="tile" id="t88"> </div>
+                <div class="tile" id="t98"> </div>
+                <div class="tile" id="t17"> </div>
+                <div class="tile" id="t27"> </div>
+                <div class="tile" id="t37"> </div>
+                <div class="tile" id="t47"> </div>
+                <div class="tile" id="t57"> </div>
+                <div class="tile" id="t67"> </div>
+                <div class="tile" id="t77"> </div>
+                <div class="tile" id="t87"> </div>
+                <div class="tile" id="t97"> </div>
+                <div class="tile" id="t16"> </div>
+                <div class="tile" id="t26"> </div>
+                <div class="tile" id="t36"> </div>
+                <div class="tile" id="t46"> </div>
+                <div class="tile" id="t56"> </div>
+                <div class="tile" id="t66"> </div>
+                <div class="tile" id="t76"> </div>
+                <div class="tile" id="t86"> </div>
+                <div class="tile" id="t96"> </div>
+                <div class="tile" id="t15"> </div>
+                <div class="tile" id="t25"> </div>
+                <div class="tile" id="t35"> </div>
+                <div class="tile" id="t45"> </div>
+                <div class="tile" id="t55">     <div class="Xblock" id="Xblock4"><img src="media/triangle.png" alt="Triangle"> </div></div>
+                <div class="tile" id="t65"> </div>
+                <div class="tile" id="t75"> </div>
+                <div class="tile" id="t85"> </div>
+                <div class="tile" id="t95"> </div>
+                <div class="tile" id="t14"> </div>
+                <div class="tile" id="t24"> </div>
+                <div class="tile" id="t34"> </div>
+                <div class="tile" id="t44"> </div>
+                <div class="tile" id="t54"> </div>
+                <div class="tile" id="t64"> </div>
+                <div class="tile" id="t74"> </div>
+                <div class="tile" id="t84"> </div>
+                <div class="tile" id="t94"> </div>
+                <div class="tile" id="t13"> </div>
+                <div class="tile" id="t23"> </div>
+                <div class="tile" id="t33"> </div>
+                <div class="tile" id="t43"> </div>
+                <div class="tile" id="t53"> </div>
+                <div class="tile" id="t63"> </div>
+                <div class="tile" id="t73"> </div>
+                <div class="tile" id="t83"> </div>
+                <div class="tile" id="t93"> </div>
+                <div class="tile" id="t12"> </div>
+                <div class="tile" id="t22"> </div>
+                <div class="tile" id="t32"> </div>
+                <div class="tile" id="t42"> </div>
+                <div class="tile" id="t52"> </div>
+                <div class="tile" id="t62"> </div>
+                <div class="tile" id="t72"> </div>
+                <div class="tile" id="t82"> </div>
+                <div class="tile" id="t92"> </div>
+                <div class="tile" id="t11"> </div>
+                <div class="tile" id="t21"> </div>
+                <div class="tile" id="t31"> </div>
+                <div class="tile" id="t41"> </div>
+                <div class="tile" id="t51"> </div>
+                <div class="tile" id="t61"> </div>
+                <div class="tile" id="t71"> </div>
+                <div class="tile" id="t81"> </div>
+                <div class="tile" id="t91"> </div>
+            </div> 
+        
+        <div class="pushupButtons">
+            <button class="pushup" id="push-up-1">1 </button>
+            <button class="pushup" id="push-up-2">2 </button>
+            <button class="pushup" id="push-up-3">3 </button>
+            <button class="pushup" id="push-up-4">4 </button>
+            <button class="pushup" id="push-up-5">5 </button>
+            <button class="pushup" id="push-up-6">6 </button>
+            <button class="pushup" id="push-up-7">7 </button>
+            <button class="pushup" id="push-up-8">8 </button>
+            <button class="pushup" id="push-up-9">9 </button>
+        </div>
+    </div>
+
+    <div class="pushleftButtons">
+        <button class="pushleft" id="push-left-9">9 </button>
+        <button class="pushleft" id="push-left-8">8 </button>
+        <button class="pushleft" id="push-left-7">7 </button>
+        <button class="pushleft" id="push-left-6">6 </button>
+        <button class="pushleft" id="push-left-5">5 </button>
+        <button class="pushleft" id="push-left-4">4 </button>
+        <button class="pushleft" id="push-left-3">3 </button>
+        <button class="pushleft" id="push-left-2">2 </button>
+        <button class="pushleft" id="push-left-1">1 </button>
+    </div>
+
+
+    
+</div>
+
+
+
+
+<div id="right">
+    <h1>MAC</h1>
+    <div id="turnCounter"> <img src="media/square.png">'s Turn</div>
+    <div id = "rules"></div>
+</div>
+
+
 </body>
 </html>
